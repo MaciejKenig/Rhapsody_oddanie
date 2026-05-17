@@ -1,0 +1,61 @@
+I-Logix-RPY-Archive version 8.15.0 * 202411191641
+
+- m_fileModifyTime = { IRPYRawContainer 
+	- size = 8;
+	- value = "DefaultComponent/DefaultConfig/BramaWjaz.cpp" 5.17.2026::22:1:44
+	"DefaultComponent/DefaultConfig/BramaWjaz.h" 5.17.2026::21:54:24
+	"DefaultComponent/DefaultConfig/Default.cpp" 5.17.2026::21:45:28
+	"DefaultComponent/DefaultConfig/Default.h" 5.17.2026::21:45:28
+	"DefaultComponent/DefaultConfig/Odbiornik.cpp" 5.17.2026::21:54:24
+	"DefaultComponent/DefaultConfig/Odbiornik.h" 5.17.2026::21:54:24
+	"DefaultComponent/DefaultConfig/object_0.cpp" 5.17.2026::20:56:13
+	"DefaultComponent/DefaultConfig/object_0.h" 5.17.2026::20:56:13
+	
+}
+- m_saveUnitAndOwnerSaveUnit = { IRPYRawContainer 
+	- size = 2;
+	- value = "GUID 3c5da0ba-3483-4f50-83ed-d22abd72804a" "GUID 8fd20c2a-1a7c-4d62-aa30-6ac7ae8070d5"
+	"GUID b80c9530-d9a5-4f43-9209-f8c636dbc063" "GUID 8fd20c2a-1a7c-4d62-aa30-6ac7ae8070d5"
+	
+}
+- size = 5;
+- hElement = { IHandle 
+	- _m2Class = "ISubsystem";
+	- _filename = ".\\..\\..\\Brama_rpy\\Default.sbsx";
+	- _name = "Default";
+	- _id = GUID 3c5da0ba-3483-4f50-83ed-d22abd72804a;
+}
+- genTime = 5.17.2026::21:54:24;
+- hElement = { IHandle 
+	- _m2Class = "ICodeGenConfigInfo";
+	- _filename = ".\\..\\..\\Brama_rpy\\DefaultComponent.cmpx";
+	- _name = "DefaultComponent\\DefaultConfig";
+	- _id = GUID 6984c654-0e02-4180-9750-72f11a4434f6;
+}
+- genTime = 5.17.2026::22:6:20;
+- hElement = { IHandle 
+	- _m2Class = "IClass";
+	- _filename = ".\\..\\..\\Brama_rpy\\Default.sbsx";
+	- _subsystem = "Default";
+	- _name = "BramaWjaz";
+	- _id = GUID fefefbda-7ad1-4d6c-8cf1-558cc69eb69a;
+}
+- genTime = 5.17.2026::22:1:44;
+- hElement = { IHandle 
+	- _m2Class = "IClass";
+	- _filename = ".\\..\\..\\Brama_rpy\\Default.sbsx";
+	- _subsystem = "Default";
+	- _name = "Odbiornik";
+	- _id = GUID 20ff2c46-8772-4b1e-8871-5e1b62aa66bd;
+}
+- genTime = 5.17.2026::21:54:24;
+- hElement = { IHandle 
+	- _m2Class = "IClass";
+	- _filename = ".\\..\\..\\Brama_rpy\\Default.sbsx";
+	- _subsystem = "Default";
+	- _class = "TopLevel";
+	- _name = "object_0";
+	- _id = GUID ecaa83c0-dfb5-430b-89cd-6f9f9719e6c0;
+}
+- genTime = 5.17.2026::21:54:24;
+
